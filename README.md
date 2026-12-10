@@ -1,50 +1,58 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=230&section=header&text=Wesley%20Santos&fontSize=70&fontAlign=50&fontAlignY=35&desc=Backend%20Developer&descSize=20&descAlign=50&descAlignY=65&animation=fadeIn" width="100%"/>
+
+<img src="assets/banner.svg" width="100%" alt="Wesley Santos · Desenvolvedor Web Full Stack"/>
+
 </div>
 
 <br/>
 
-## 👨‍💻 Sobre Mim
+<img src="assets/titulo-sobre.svg" width="100%" alt="Sobre"/>
 
-Sou um Desenvolvedor Backend focado em resolver problemas complexos e modernizar aplicações. Tenho experiência prática tanto na manutenção de sistemas legados robustos quanto na criação de novas arquiteturas escaláveis.
+```php
+<?php
+$wesley = [
+    'cargo'    => 'Desenvolvedor Web Full Stack',
+    'stack'    => ['PHP', 'Laravel', 'Vue', 'React'],
+    'tambem'   => ['C#', '.NET'],
+    'atuacao'  => ['OneCommerce', 'GestCloud'],
+    'formacao' => 'ADS · Uninassau (jan/2027)',
+    'lema'     => 'Entender a regra de negócio antes da sintaxe.',
+];
+```
 
-Minha atuação principal envolve:
-* **Modernização:** Migração e refatoração de sistemas e gateways de pagamento.
-* **Back-end:** Desenvolvimento sólido com **Laravel (PHP)** e **.NET Framework (C#)**.
-* **Acadêmico:** Cursando Análise e Desenvolvimento de Sistemas na Uninassau.
+**Agora:**
+- **OneCommerce** — manutenção e evolução de projetos Laravel, WordPress e React para clientes da Espanha
+- **GestCloud** — sistemas multi-tenant para órgãos públicos, em Laravel
+- **Projetos próprios** — Croniz e Palavra Viva, em desenvolvimento
+- **Uninassau** — último semestre de ADS
 
-Estou sempre em busca de eficiência de código e boas práticas de arquitetura de software.
+<img src="assets/titulo-stack.svg" width="100%" alt="Stack"/>
 
-## 🛠 Habilidades e Ferramentas
-
-<div align="left">
-  <img align="center" alt="Laravel" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg">
-  <img align="center" alt="PHP" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg">
-  <img align="center" alt="C#" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg">
-  <img align="center" alt="DotNet" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg">
-  <img align="center" alt="MySQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg">
-  <img align="center" alt="Git" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg">
-  <img align="center" alt="HTML" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg">
-</div>
+<img src="assets/stack.svg" width="100%" alt="Stack: PHP, Laravel, Vue, React, MySQL, Docker, GitHub Actions e mais"/>
 
 <br/>
 
-## 📫 Conecte-se Comigo
+<img src="assets/titulo-projetos.svg" width="100%" alt="O que eu construí"/>
 
-<div align="left"> 
-  <a href="https://www.linkedin.com/in/wesley-santos-6b60802b4" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-  </a> 
-  <a href="mailto:contatowesleysantos103094@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-  </a>
-  <a href="https://www.youtube.com/@Wesley_Santos085" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank">
-  </a>
-  <a href="https://instagram.com/wesley_santto2" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
-  </a>
-</div>
+<p align="center">
+  <img src="assets/projeto-1.svg" width="49%" alt="Croniz"/>
+  <img src="assets/projeto-2.svg" width="49%" alt="Palavra Viva"/>
+</p>
+<p align="center">
+  <img src="assets/projeto-3.svg" width="49%" alt="Controle de Patrimônio"/>
+  <img src="assets/projeto-4.svg" width="49%" alt="Experiência em C# e .NET"/>
+</p>
+<p align="center">
+  <img src="assets/projeto-5.svg" width="49%" alt="GestFrota + API REST"/>
+  <img src="assets/projeto-6.svg" width="49%" alt="Tramitação de Processos"/>
+</p>
 
----
+<p align="center"><sub>O código dos projetos de clientes é privado.</sub></p>
+
+<img src="assets/titulo-contato.svg" width="100%" alt="Contato"/>
+
+<p align="center">
+  <a href="https://linkedin.com/in/wesleysanto"><img src="assets/btn-linkedin.svg" width="190" alt="LinkedIn"/></a>
+  <a href="mailto:wesleysantos103094@gmail.com"><img src="assets/btn-email.svg" width="190" alt="E-mail"/></a>
+  <a href="https://wesley-ss-portfolio.vercel.app"><img src="assets/btn-portfolio.svg" width="190" alt="Portfólio"/></a>
+</p>
